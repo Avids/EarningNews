@@ -1,0 +1,29 @@
+[
+  {
+    "epsDate": "2026-12-01T05:15:00",
+    "ticker": "NIO",
+    "name": "NIO Inc.",
+    "summary": "NIO (NIO) reported earnings of $0.06 per share on revenue of $5.06 billion for the  third quarter ended September 2026.  The consensus estimate was a loss of $0.03 per share on  revenue of $4.97 billion. The company beat consensus estimates by 300.00% while revenue grew 65.43% on a year-over-year basis.<br /><br />The company  said it expects fourth quarter revenue of $4.386 billion to $4.563 billion. The current consensus revenue estimate is $5.790 billion for the quarter ending December 31, 2026.<br /><br />NIO Inc. is a pioneer and a leading company in the global smart electric vehicle market.",
+    "subject": "NIO Beat Consensus Estimates, Sees Revenue Below Estimates",
+    "quarter": " third quarter ended September 2026",
+    "fileName": "2612017515",
+    "eps": 0.06,
+    "ewGrade": null,
+    "pwrRating": null,
+    "estimate": -0.03,
+    "whisper": 999,
+    "highEstimate": -0.03,
+    "lowEstimate": -0.03,
+    "revenue": 5064.45,
+    "revenueEstimate": 4970.0,
+    "earningsGrowth": 1.2857142857142858,
+    "revenueGrowth": 0.6543099863557685,
+    "earningsSurprise": 3,
+    "revenueSurprise": 0.019004024144869215,
+    "prevEarningsGrowth": 0.875,
+    "prevRevenueGrowth": 0.7849529754573945,
+    "q1Ref": "202609",
+    "fY1Ref": "202612",
+    "status": null
+  }
+]
