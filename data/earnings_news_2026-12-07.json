@@ -1,0 +1,29 @@
+[
+  {
+    "epsDate": "2026-12-07T16:30:00",
+    "ticker": "TOL",
+    "name": "Toll Brothers, Inc.",
+    "summary": "Toll Brothers (TOL) reported earnings of $4.11 per share on revenue of $3.63 billion for the fiscal fourth quarter ended October 2026.  The consensus earnings estimate was $4.88 per share on  revenue of $3.50 billion. The company missed consensus estimates by 15.78% while revenue grew 6.15% on a year-over-year basis.<br /><br />The company  said it expects  first quarter  revenue of $1.60 billion to $1.72 billion and fiscal  revenue of $8.50 billion to $9.60 billion. The current consensus revenue estimate is $1.90 billion for the quarter ending January 31, 2027, and revenue of $10.88 billion for the year ending October 31, 2027.<br /><br />Toll Brothers Inc designs, builds, markets and arranges financing for single-family detached and attached homes in luxury residential communities.",
+    "subject": "Toll Brothers Missed Consensus Estimates, Sees Revenue Below Estimates",
+    "quarter": " fiscal fourth quarter ended October 2026",
+    "fileName": "2612071331",
+    "eps": 4.11,
+    "ewGrade": null,
+    "pwrRating": null,
+    "estimate": 4.88,
+    "whisper": 999,
+    "highEstimate": 5.0,
+    "lowEstimate": 4.75,
+    "revenue": 3633.862,
+    "revenueEstimate": 3500.0,
+    "earningsGrowth": -0.10262008733624454,
+    "revenueGrowth": 0.06147809866103795,
+    "earningsSurprise": -0.15778688524590165,
+    "revenueSurprise": 0.03824628571428571,
+    "prevEarningsGrowth": -0.2037533512064343,
+    "prevRevenueGrowth": -0.09722398125439499,
+    "q1Ref": "202610",
+    "fY1Ref": "202610",
+    "status": null
+  }
+]
