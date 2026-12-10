@@ -20,8 +20,8 @@
     "revenueGrowth": 0.030360917050219267,
     "earningsSurprise": -0.03296703296703297,
     "revenueSurprise": -0.022554099808626528,
-    "prevEarningsGrowth": null,
-    "prevRevenueGrowth": null,
+    "prevEarningsGrowth": 0.15789473684210525,
+    "prevRevenueGrowth": 0.030360917050219267,
     "q1Ref": "202610",
     "fY1Ref": "202704",
     "status": null
