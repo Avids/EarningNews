@@ -1,0 +1,29 @@
+[
+  {
+    "epsDate": "2026-12-21T16:05:00",
+    "ticker": "RFIL",
+    "name": "RF Industries Inc.",
+    "summary": "RF Industries (RFIL) reported earnings of $0.18 per share on revenue of $24.90 million for the fiscal fourth quarter ended October 2026.  The consensus earnings estimate was $0.18 per share on  revenue of $25.41 million. The company reported in-line with consensus estimates while revenue grew 9.74% on a year-over-year basis.<br /><br />RF Industries designs and manufactures a broad range of interconnect products across diversified, growing markets, including wireless/wireline telecom, data communications and industrial. ",
+    "subject": "RF Industries Reported In-line with Estimates",
+    "quarter": " fiscal fourth quarter ended October 2026",
+    "fileName": "2612213103",
+    "eps": 0.18,
+    "ewGrade": null,
+    "pwrRating": null,
+    "estimate": 0.18,
+    "whisper": 999,
+    "highEstimate": 0.2,
+    "lowEstimate": 0.2,
+    "revenue": 24.896,
+    "revenueEstimate": 25.41,
+    "earningsGrowth": 0,
+    "revenueGrowth": 0.0974169091069382,
+    "earningsSurprise": 0,
+    "revenueSurprise": -0.020228256591892955,
+    "prevEarningsGrowth": 0.7777777777777778,
+    "prevRevenueGrowth": 0.21071248105103588,
+    "q1Ref": "202610",
+    "fY1Ref": "202610",
+    "status": null
+  }
+]
