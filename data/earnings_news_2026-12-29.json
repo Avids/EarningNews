@@ -1,0 +1,29 @@
+[
+  {
+    "epsDate": "2026-12-29T16:00:00",
+    "ticker": "AVXL",
+    "name": "Anavex Life Sciences Corp.",
+    "summary": "Anavex Life Sciences (AVXL) reported a loss of $0.20 per share on revenue of $0.00 million for the fiscal fourth quarter ended September 2026.  The consensus estimate was a loss of $0.11 per share. The company missed consensus estimates by 81.82%.<br /><br />Anavex Life Sciences Corp.  is a publicly traded biopharmaceutical company dedicated to the development of differentiated therapeutics for the treatment of neurodegenerative and neurodevelopmental disorders including Alzheimer\u2019s disease, Parkinson\u2019s disease, Rett syndrome and other central nervous system (CNS) diseases, pain, and various types of cancer.",
+    "subject": "Anavex Life Sciences Missed Consensus Estimates",
+    "quarter": " fiscal fourth quarter ended September 2026",
+    "fileName": "2612292912",
+    "eps": -0.2,
+    "ewGrade": null,
+    "pwrRating": null,
+    "estimate": -0.11,
+    "whisper": 999,
+    "highEstimate": -0.11,
+    "lowEstimate": -0.11,
+    "revenue": 0.0,
+    "revenueEstimate": 0.000999,
+    "earningsGrowth": -0.8181818181818182,
+    "revenueGrowth": null,
+    "earningsSurprise": -0.8181818181818182,
+    "revenueSurprise": -1,
+    "prevEarningsGrowth": 1.5,
+    "prevRevenueGrowth": null,
+    "q1Ref": "202609",
+    "fY1Ref": "202609",
+    "status": null
+  }
+]
