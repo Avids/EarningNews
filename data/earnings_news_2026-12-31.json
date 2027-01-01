@@ -1,0 +1,29 @@
+[
+  {
+    "epsDate": "2026-12-31T08:17:00",
+    "ticker": "TAYD",
+    "name": "Taylor Devices Inc.",
+    "summary": "Taylor Devices (TAYD) reported earnings of $0.20 per share on revenue of $9.44 million for the fiscal second quarter ended November 2026.  The consensus earnings estimate was $0.88 per share on  revenue of $13.00 million. The company missed consensus estimates by 77.27% while revenue fell 18.65% compared to the same quarter a year ago.<br /><br /> TAYLOR DEVICES INC. designs, develops, manufactures and markets tension control, energy storage and shock absorption devices for use in various types of machinery, equipment & structures.   \n",
+    "subject": "Taylor Devices Missed Consensus Estimates",
+    "quarter": " fiscal second quarter ended November 2026",
+    "fileName": "2612318366",
+    "eps": 0.2,
+    "ewGrade": null,
+    "pwrRating": null,
+    "estimate": 0.88,
+    "whisper": 999,
+    "highEstimate": 0.98,
+    "lowEstimate": 0.98,
+    "revenue": 9.44,
+    "revenueEstimate": 13.0,
+    "earningsGrowth": -0.6875,
+    "revenueGrowth": -0.18648741813167874,
+    "earningsSurprise": -0.7727272727272727,
+    "revenueSurprise": -0.27384615384615385,
+    "prevEarningsGrowth": -0.8,
+    "prevRevenueGrowth": -0.26396450897358337,
+    "q1Ref": "202611",
+    "fY1Ref": "202705",
+    "status": null
+  }
+]
